@@ -7,8 +7,7 @@ internal class Program
     static void Main(string[] args)
     {
         Console.WriteLine("Hello, World!");
-        //Six();
-        Eight();
+        // just manually call whatever thing you want here
     }
 
     static void One()
